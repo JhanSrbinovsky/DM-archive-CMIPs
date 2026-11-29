@@ -26,7 +26,7 @@
 
 - [x]  ** SCOUT-AM @ petrichor.csiro.au **
 
-      `/datastore/projects/ACCESS/PseudoArchive/CMIP6/non-CMIP/CMORised/ACCESS-ESM1-5/CNP-MIP/<Experiment>`
+      `/datastore/projects/ACCESS/CMIParchive/CMIP6/non-CMIP/CMORised/ACCESS-ESM1-5/CNP-MIP/<Experiment>`
 
 - [x]  ** temporary archive of raw data @ NCI **
 
