@@ -31,5 +31,5 @@ Note the consistent part, the non-platform-dependent part of the path:
 
 ## Comments
 
-The only partial info recorded on CSIRO's confluence site is that this was one of three ensemble members and the branch year was 1250.
+The only partial info recorded on [CSIRO's confluence site](https://confluence.csiro.au/spaces/ACCESS/pages/1348927959/CMIP6+Archive+-+ACCESS-CM2) is that this was one of three ensemble members and the branch year was 1250.
 Previously this experiment was not archived. 
