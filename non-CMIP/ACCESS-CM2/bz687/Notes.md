@@ -31,4 +31,7 @@ Note the consistent part, the non-platform-dependent part of the path:
 
 ## Comments
 
-Undocumented - 
+Undocumented -
+
+Although this claims size is 14Tb, another copy that I found was only ~2.8Tb. 
+Suggesting either that this copy was drastically incomplete OR that the 14Tb version was somehow corrupted (although that doesnt appear to be the case).
