@@ -32,3 +32,9 @@ Note the consistent part, the non-platform-dependent part of the path:
 ## Comments
 
 Undocumented - 
+
+This experiment had the peculiarity that it would not tar-n-split cleanly. It was found that the corruption can be isolated to the restart/cpl/ directory. 
+Furthermore, tar-ing without splitting was OK, which we have done in a2i.tar, o2i.tar, i2a.tar. 
+Note that it was the o21 component that was tripping up the splitting part.
+
+  
